@@ -32,7 +32,7 @@ Version 0.4 (2014-08-25)
 FavoImgs.exe --source=list --slug=abcd
 ```
 
-#### 업데이트 기록
+## 업데이트 기록
 Version 0.4 (2014-08-25)
 
 * 새 기능
