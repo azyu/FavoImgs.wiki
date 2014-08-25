@@ -12,6 +12,10 @@ Version 0.4 (2014-08-25)
 * [Dropbox](https://db.tt/ULSMXErM) --  권장
 * [OneDrive](http://1drv.ms/VMUimS)
 
+Version 0.3 (2014-08-02)
+
+* [Dropbox](https://db.tt/GFJLXJPe) -- 권장
+* [OneDrive](http://1drv.ms/1qyAGwy)
 
 ## 설치
 
@@ -37,13 +41,16 @@ Version 0.4 (2014-08-25)
 
 6. 이후, 다시 실행하게 되면 새로 추가한 관심글에 있는 이미지만 다운로드 받습니다.
 
-
-
 ## 사용예제
 
 * 리스트 ‘abcd’에 담긴 이미지를 저장하고 싶어요!
 ```
 FavoImgs.exe --source=list --slug=abcd
+```
+
+* 내 트윗에 담긴 이미지를 D:\Imgs 폴더에 저장하고 싶어요!
+```
+FavoImgs.exe --source=tweets --path=D:\Imgs
 ```
 
 ## 업데이트 기록
