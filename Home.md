@@ -53,6 +53,28 @@ FavoImgs.exe --source=list --slug=abcd
 FavoImgs.exe --source=tweets --path=D:\Imgs
 ```
 
+## 커맨드 라인 명령어 옵션
+* -c, --continue (선택)
+ * 최근 1000개 이전의 관심글에 이어서 첨부 이미지를 다운로드 받습니다.
+
+* --reset_path (선택)
+ * 파일이 다운로드되는 경로를 초기화 합니다. (혹은 Run_ResetDownloadPath.cmd 파일로 실행)
+
+* -a, --all (선택)
+ * 내가 등록한 관심글 모두의 첨부 이미지를 다운로드 받습니다. (혹은 Run_GetThemAll.cmd 파일로 실행)
+
+* --source (선택)
+ * 어떤 트윗에서 이미지를 읽어올 것인지 결정합니다.
+  * --source=favorites : 관심글에서 가져옵니다. (기본값)
+  * --source=list : 리스트에서 가져옵니다.
+  * --source=tweets : 내 트윗에서 가져옵니다.
+
+* --slug (선택)
+ * 리스트의 이름을 지정합니다.
+
+* --path (선택)
+ * 다운로드 된 이미지 파일이 저장되는 경로를 지정합니다.
+
 ## 업데이트 기록
 Version 0.4 (2014-08-25)
 
