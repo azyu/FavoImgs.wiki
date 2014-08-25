@@ -97,4 +97,4 @@ Version 0.3 (2014-08-02)
  * --help를 입력하면 도움말을 표시한 채로 프로그램이 실행되는 문제를 수정하였습니다.
  * API 대신 Limit라고 표시되던 오타를 수정하였습니다.
 
-## FAQ
+## [자주 묻는 질문](https://github.com/azyu/FavoImgs/wiki/FAQ)
