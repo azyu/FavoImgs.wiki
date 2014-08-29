@@ -63,26 +63,14 @@ FavoImgs.exe --source=tweets --path=D:\Imgs
 ```
 
 ## 커맨드 라인 명령어 옵션
-* -c, --continue (선택)
- * 최근 1000개 이전의 관심글에 이어서 첨부 이미지를 다운로드 받습니다.
-
-* --reset_path '경로' (선택)
- * 파일이 다운로드되는 경로를 초기화 합니다. (혹은 Run_ResetDownloadPath.cmd 파일로 실행)
-
-* -a, --all (선택)
- * 내가 등록한 관심글 모두의 첨부 이미지를 다운로드 받습니다. (혹은 Run_GetThemAll.cmd 파일로 실행)
-
-* --source '구분자' (선택)
- * 어떤 트윗에서 이미지를 읽어올 것인지 결정합니다.
-  * --source=favorites : 관심글에서 가져옵니다. (기본값)
-  * --source=list : 리스트에서 가져옵니다.
-  * --source=tweets : 내가 작성한 트윗에서 가져옵니다.
-
-* --slug '리스트 이름' (선택)
- * 리스트의 이름을 지정합니다.
-
-* --path '경로' (선택)
- * 다운로드 된 이미지 파일이 저장되는 경로를 지정합니다.
+|옵션|인자|의미|
+|:----|:----|:----|
+|-c. --continue|없음|최근 1000개 이전의 관심글에 이어서 첨부 이미지를 다운로드 받습니다.|
+|--reset_path|없음|파일이 다운로드되는 경로를 초기화 합니다. (혹은 Run_ResetDownloadPath.cmd 파일로 실행)|
+|-a, -all|없음|트위터에서 가져올 수 있는 최대한의 트윗을 가져옵니다. (혹은 Run_GetThemAll.cmd 파일로 실행)|
+|--source|구분자|어떤 트윗에서 이미지를 읽어올 것인지 결정합니다.<br><br>favorites : 관심글에서 가져옵니다. (기본값)<br><br>list : 리스트에서 가져옵니다.<br><br>tweets : 내가 작성한 트윗에서 가져옵니다.|
+|--slug|리스트 이름|특정 리스트의 이름을 지정합니다.|
+|--path|경로|다운로드 된 이미지 파일이 저장되는 경로를 지정합니다.|
 
 ## [업데이트 기록](https://github.com/azyu/FavoImgs/wiki/Version-History)
 
