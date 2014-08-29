@@ -47,7 +47,9 @@ Version 0.3 (2014-08-02)
 명령 프롬프트를 실행하는 방법은 다음과 같습니다.
 
 1. 탐색기로 FavoImgs.exe가 있는 폴더에 이동합니다.
+
 2. 그 상태에서 ALT + D키를 누르고 CMD라고 입력합니다.
+
 3. 잠시 후, 작고 검은 창이 표시됩니다. 이 상태에서 사용예제의 문장을 입력하시면 됩니다.
 
 * 리스트 ‘abcd’에 담긴 이미지를 저장하고 싶어요!
@@ -55,7 +57,7 @@ Version 0.3 (2014-08-02)
 FavoImgs.exe --source=list --slug=abcd
 ```
 
-* 내 트윗에 담긴 이미지를 D:\Imgs 폴더에 저장하고 싶어요!
+* 내가 작성한 트윗에 담긴 이미지를 D:\Imgs 폴더에 저장하고 싶어요!
 ```
 FavoImgs.exe --source=tweets --path=D:\Imgs
 ```
@@ -74,7 +76,7 @@ FavoImgs.exe --source=tweets --path=D:\Imgs
  * 어떤 트윗에서 이미지를 읽어올 것인지 결정합니다.
   * --source=favorites : 관심글에서 가져옵니다. (기본값)
   * --source=list : 리스트에서 가져옵니다.
-  * --source=tweets : 내 트윗에서 가져옵니다.
+  * --source=tweets : 내가 작성한 트윗에서 가져옵니다.
 
 * --slug '리스트 이름' (선택)
  * 리스트의 이름을 지정합니다.
