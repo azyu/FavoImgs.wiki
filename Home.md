@@ -65,14 +65,19 @@ FavoImgs.exe --source=list --slug=abcd
 FavoImgs.exe --source=tweets --path=D:\Imgs
 ```
 
-* 특정인 'abcd'의 관심글에 포함된 이미지를 저장하고 싶어요!
+* 특정인 'efgh'의 관심글에 포함된 이미지를 저장하고 싶어요!
 ```
-FavoImgs.exe --screen_name=abcd
+FavoImgs.exe --screen_name=efgh
 ```
 
-* 특정인 'abcd'의 트윗에 포함된 이미지를 저장하고 싶어요! 아, 그 사람이 리트윗한 트윗은 빼구요.
+* 특정인 'efgh'의 트윗에 포함된 이미지를 저장하고 싶어요! 아, 그 사람이 리트윗한 트윗은 빼구요.
 ```
-FavoImgs.exe --source=tweets --screen_name=abcd --exclude_rts
+FavoImgs.exe --source=tweets --screen_name=efgh --exclude_rts
+```
+
+* 특정인 'efgh'의 공개 리스트 'abcd'에 포함된 이미지를 저장하고 싶어요!
+```
+FavoImgs.exe --source=list --slug=abcd --screen_name=efgh
 ```
 
 ## 커맨드 라인 명령어 옵션
