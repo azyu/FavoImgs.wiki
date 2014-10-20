@@ -78,6 +78,7 @@ FavoImgs.exe --source=tweets --screen_name=abcd
 ## 커맨드 라인 명령어 옵션
 |옵션|인자|의미|
 |:----|:----|:----|
+|--exclude_rts|없음|리트윗은 대상에서 제외합니다.|
 |--reset_path|없음|파일이 다운로드되는 경로를 초기화 합니다. (혹은 Run_ResetDownloadPath.cmd 파일로 실행)|
 |--source|구분자|어떤 트윗에서 이미지를 읽어올 것인지 결정합니다.<br><br>favorites : 관심글에서 가져옵니다. (기본값)<br><br>list : 리스트에서 가져옵니다.<br><br>tweets : 내가 작성한 트윗에서 가져옵니다.|
 |--slug|리스트 이름|특정 리스트의 이름을 지정합니다.|
