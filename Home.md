@@ -7,6 +7,10 @@
  내 트위터의 관심글에 포함된 이미지 파일을 내 PC에 저장합니다. C#으로 개발되었습니다.
 
 ## 다운로드
+Version 0.45 (2014-10-20)
+
+* [Dropbox](https://db.tt/nqW8h8x5) --  권장
+
 Version 0.4 (2014-08-25)
 
 * [Dropbox](https://db.tt/ULSMXErM) --  권장
@@ -28,8 +32,7 @@ Version 0.3 (2014-08-02)
  [Mono](http://www.mono-project.com/download/)가 설치되어 있어야 합니다.
 
 ## 사용법
-1. FavoImgs.exe를 실행하면 최근 1000개의 관심글에 대해 이미지를 다운로드 받습니다.
- 1. Run_GetThemAll.cmd을 실행하시면 모든 관심글에 대해 이미지를 다운로드 받습니다.
+1. FavoImgs.exe를 실행하면 최근 3200개의 관심글 및 트윗, 최근 800개의 리스트에 대해 이미지를 다운로드 받습니다.
 
 2. 프로그램을 실행하면 명령 프롬프트 창이 하나 뜹니다. 그리고 이미지를 저장할 폴더를 선택할 수 있는 윈도우가 표시됩니다. 선택하지 않으면 기본적으로 '내 사진' 폴더 안의 FavoImgs 폴더 안에 저장합니다.
 
@@ -62,12 +65,20 @@ FavoImgs.exe --source=list --slug=abcd
 FavoImgs.exe --source=tweets --path=D:\Imgs
 ```
 
+* 특정인 'abcd'의 관심글에 포함된 이미지를 저장하고 싶어요!
+```
+FavoImgs.exe --screen_name=abcd
+```
+
+* 특정인 'abcd'의 트윗에 포함된 이미지를 저장하고 싶어요!
+```
+FavoImgs.exe --source=tweets --screen_name=abcd
+```
+
 ## 커맨드 라인 명령어 옵션
 |옵션|인자|의미|
 |:----|:----|:----|
-|-c. --continue|없음|최근 1000개 이전의 관심글에 이어서 첨부 이미지를 다운로드 받습니다.|
 |--reset_path|없음|파일이 다운로드되는 경로를 초기화 합니다. (혹은 Run_ResetDownloadPath.cmd 파일로 실행)|
-|-a, -all|없음|트위터에서 가져올 수 있는 최대한의 트윗을 가져옵니다. (혹은 Run_GetThemAll.cmd 파일로 실행)|
 |--source|구분자|어떤 트윗에서 이미지를 읽어올 것인지 결정합니다.<br><br>favorites : 관심글에서 가져옵니다. (기본값)<br><br>list : 리스트에서 가져옵니다.<br><br>tweets : 내가 작성한 트윗에서 가져옵니다.|
 |--slug|리스트 이름|특정 리스트의 이름을 지정합니다.|
 |--path|경로|다운로드 된 이미지 파일이 저장되는 경로를 지정합니다.|
