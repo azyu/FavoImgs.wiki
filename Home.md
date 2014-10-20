@@ -70,9 +70,9 @@ FavoImgs.exe --source=tweets --path=D:\Imgs
 FavoImgs.exe --screen_name=abcd
 ```
 
-* 특정인 'abcd'의 트윗에 포함된 이미지를 저장하고 싶어요!
+* 특정인 'abcd'의 트윗에 포함된 이미지를 저장하고 싶어요! 아, 그 사람이 리트윗한 트윗은 빼구요.
 ```
-FavoImgs.exe --source=tweets --screen_name=abcd
+FavoImgs.exe --source=tweets --screen_name=abcd --exclude_rts
 ```
 
 ## 커맨드 라인 명령어 옵션
