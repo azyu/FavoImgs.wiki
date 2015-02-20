@@ -89,6 +89,7 @@ FavoImgs.exe --source=list --slug=abcd --screen_name=efgh
 |--source|구분자|어떤 트윗에서 이미지를 읽어올 것인지 결정합니다.<br><br>favorites : 관심글에서 가져옵니다. (기본값)<br><br>list : 리스트에서 가져옵니다.<br><br>tweets : 내가 작성한 트윗에서 가져옵니다.|
 |--slug|리스트 이름|특정 리스트의 이름을 지정합니다.|
 |--path|경로|다운로드 된 이미지 파일이 저장되는 경로를 지정합니다.|
+|--group|구분자|파일 다운로드 시, 파일을 어떻게 나누어 저장할 것인지 결정합니다.<br><br>screen_name : 해당 트윗을 작성한 사람의 계정 이름으로 폴더를 만들고 그곳에 파일을 저장합니다. (기본값)<br>none : 이 기능을 사용하지 않습니다. (0.45 이전 버전의 기본값)|
 
 ## [업데이트 기록](https://github.com/azyu/FavoImgs/wiki/Version-History)
 
