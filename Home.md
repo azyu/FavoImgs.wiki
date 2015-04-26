@@ -6,20 +6,7 @@
 
  내 트위터의 관심글에 포함된 이미지 파일을 내 PC에 저장합니다. C#으로 개발되었습니다.
 
-## 다운로드
-Version 0.45 (2014-10-20)
-
-* [Dropbox](https://db.tt/nqW8h8x5) --  권장
-
-Version 0.4 (2014-08-25)
-
-* [Dropbox](https://db.tt/ULSMXErM) --  권장
-* [OneDrive](http://1drv.ms/VMUimS)
-
-Version 0.3 (2014-08-02)
-
-* [Dropbox](https://db.tt/GFJLXJPe) -- 권장
-* [OneDrive](http://1drv.ms/1qyAGwy)
+## [다운로드](https://github.com/azyu/FavoImgs/releases)
 
 ## 설치
 
