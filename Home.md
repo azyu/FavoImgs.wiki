@@ -69,7 +69,7 @@ FavoImgs.exe --source=list --slug=abcd --screen_name=efgh
 
 * 해쉬태그 '#東條希生誕祭2015'로 검색한 결과에 포함된 이미지를 저장하고 싶어요! 그리고 트윗한 사람 이름으로 폴더 안 만들고 싶어요.
 ```
-FavoImgs.exe --source=search --group=none --query="#東條希生誕祭2015 filter:images -filter:retweets"
+FavoImgs.exe --source=hashtag --group=none --hashtag="#東條希生誕祭2015"
 ```
 
 ## 커맨드 라인 명령어 옵션
@@ -78,11 +78,11 @@ FavoImgs.exe --source=search --group=none --query="#東條希生誕祭2015 filte
 |--screen_name|트위터 계정|대상 트위터 계정을 지정합니다.|
 |--exclude_rts|없음|리트윗은 대상에서 제외합니다.|
 |--reset_path|없음|파일이 다운로드되는 경로를 초기화 합니다. (혹은 Run_ResetDownloadPath.cmd 파일로 실행)|
-|--source|구분자|어떤 트윗에서 이미지를 읽어올 것인지 결정합니다.<br><br>favorites : 관심글에서 가져옵니다. (기본값)<br><br>list : 리스트에서 가져옵니다.<br><br>tweets : 내가 작성한 트윗에서 가져옵니다.<br><br>search: 검색한 트윗에서 가져옵니다.|
+|--source|구분자|어떤 트윗에서 이미지를 읽어올 것인지 결정합니다.<br><br>favorites : 관심글에서 가져옵니다. (기본값)<br><br>list : 리스트에서 가져옵니다.<br><br>tweets : 내가 작성한 트윗에서 가져옵니다.<br><br>hashtag: 해쉬태그로 검색한 트윗에서 가져옵니다.|
 |--slug|리스트 이름|특정 리스트의 이름을 지정합니다.|
 |--path|경로|다운로드 된 이미지 파일이 저장되는 경로를 지정합니다.|
 |--group|구분자|파일 다운로드 시, 파일을 어떻게 나누어 저장할 것인지 결정합니다.<br><br>screen_name : 해당 트윗을 작성한 사람의 계정 이름으로 폴더를 만들고 그곳에 파일을 저장합니다. (기본값)<br>none : 이 기능을 사용하지 않습니다. (0.45 이전 버전의 기본값)|
-|--query|검색 쿼리|검색 조건을 설정합니다.|
+|--hashtag|해쉬태그|검색에 사용할 해쉬태그를 설정합니다.|
 
 ## [업데이트 기록](https://github.com/azyu/FavoImgs/wiki/Version-History)
 
