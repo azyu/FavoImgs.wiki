@@ -12,7 +12,7 @@
 
 * Windows에서 설치
 
- [.NET Framework 4.0](http://www.microsoft.com/ko-kr/download/details.aspx?id=17851) 이상이 설치되어 있어야 합니다.
+ [.NET Framework 4.5](http://www.microsoft.com/ko-kr/download/details.aspx?id=17851) 이상이 설치되어 있어야 합니다.
 
 * Mac OS X / Linux에서 설치
 
